@@ -1,23 +1,24 @@
 #!/usr/bin/env python3
-"""The Houseplant's Complaint, One Line.
+"""The Houseplant's Complaint, One Line (v2).
 
 Writes the single text a thirsty houseplant sends its owner after a week
 without water to /output/entry.txt.
 
-The line (14 words, 81 characters): a dry accusation with the twist saved
-for the last word. The plant has gone seven days without water while the
-owner kept misting the fake succulent instead -- and the punch word,
-"plastic", lands at the very end. The clipped opening ("Seven days, no
-water.") reads like a real text message, and "watched you mist" makes the
-neglect concrete: the owner tended the plant that never needed it.
+The line (15 words, 78 characters): the owner's phone app reminded them to
+water the plant three times, and the owner swiped every reminder away. The
+neglect is active, not forgetful -- the plant knows the reminders arrived,
+because the plant was right there when they were dismissed. The repeated
+"three times" is the punch: the first occurrence states the reminders, the
+second turns them into an accusation, and the line ends on the count of how
+many chances the owner threw away. No photosynthesis joke, no drama-queen
+plea: just a dry, specific charge the owner cannot deny.
 """
 
 import os
 
 ENTRY = (
-    "Seven days, no water. "
-    "I watched you mist the succulent. "
-    "The succulent is plastic."
+    "Your app reminded you to water me three times. "
+    "You swiped it away three times."
 )
 
 MAX_CHARS = 140
